@@ -47,7 +47,7 @@ To adapt to the rapidly evolving field of NLP, this course is designed to simula
 | **Nov 16** | **BERT;** <span style="color:#8a0317;font-weight:600">HPC Guest Lecture Part II</span> [Peter Nadel](guest-speaker.md) | continue from last time | [BERT](https://web.stanford.edu/~jurafsky/slp3/9.pdf) | HW11.1 out |  | |
 | **Nov 23** | **LLMs, ChatGPT, CoT, T5 and RAG** | [Slides](https://tufts.box.com/s/xvqeqvwieiqe6mvqmht75xrrgsxwz3ky) | [Post-Training](https://web.stanford.edu/~jurafsky/slp3/8.pdf); [RAG](https://web.stanford.edu/~jurafsky/slp3/11.pdf) | <span style="color:#8a0317;font-weight:600">HW11.1 due</span> | [Paper R1](readings.html): **Team B** | |
 | **Nov 30** | **SOTA LLMs, Agent, NLP applications** | [Slides](https://tufts.box.com/s/wxugnh780fjxjnkm4kpceh2n0ah3ed36) | | | [Paper R3](readings.html): **Team C** | |
-| **Dec 7** | **Industry Talk: Geneva Yang** | [schedule](guest-speaker.md) | | | [Paper R2](readings.html): **Team A** | |
+| **Dec 7** | **Industry Talk: [Geneva Yang](guest-speaker.md)** | [schedule](guest-speaker.md) | | | [Paper R2](readings.html): **Team A** | |
 | **Dec 14** | **Project Presentations** | | | | | |
 | **Dec 19** | **Final paper due** | | | <span style="color:#8a0317;font-weight:600">final paper due</span> | | |
 
