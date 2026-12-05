@@ -92,4 +92,4 @@ Nov.9, 2026 - project initial proposal due (after this date, we can still refine
 
 Dec.14, 2026 - last day of class, project presentation 
 
-Dec.18, 2026 - final paper due
+Dec.20, 2026 - final paper due

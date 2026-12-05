@@ -49,7 +49,7 @@ To adapt to the rapidly evolving field of NLP, this course is designed to simula
 | **Nov 30** | **SOTA LLMs, Agent, NLP applications** | [Slides](https://tufts.box.com/s/wxugnh780fjxjnkm4kpceh2n0ah3ed36) | | | [Paper R3](readings.html): **Team C** | |
 | **Dec 7** | **Industry Talk: [Geneva Yang](guest-speaker.md)** | [schedule](guest-speaker.md) | | | [Paper R2](readings.html): **Team A** | |
 | **Dec 14** | **Project Presentations** | | | | | |
-| **Dec 19** | **Final paper due** | | | <span style="color:#8a0317;font-weight:600">final paper due</span> | | |
+| **Dec 20** | **Final paper due** | | | <span style="color:#8a0317;font-weight:600">final paper due</span> | | |
 
 ---
 
